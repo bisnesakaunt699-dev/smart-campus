@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Жаңалықтар | Smart Campus</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #004a99;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    main {
+      flex: 1;
+      padding: 40px 5%;
+    }
+
+    h2 {
+      color: #004a99;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .news-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .news-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 320px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .news-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .news-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .news-content {
+      padding: 15px;
+      text-align: left;
+    }
+
+    .news-content h3 {
+      color: #004a99;
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+
+    .news-content p {
+      color: #333;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .read-more {
+      display: inline-block;
+      margin-top: 10px;
+      color: #007bff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .read-more:hover {
+      text-decoration: underline;
+    }
+
+    a.back {
+      display: block;
+      text-align: center;
+      margin: 40px 0 20px;
+      color: #007bff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a.back:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #003366;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>📰 Университет жаңалықтары</header>
+
+  <main>
+    <h2>Соңғы жаңалықтар мен іс-шаралар</h2>
+
+    <div class="news-container">
+
+      <div class="news-card">
+        <img src="pervash.jpg" alt="Бірінші курс студенттері">
+        <div class="news-content">
+          <h3>Жаңа оқу жылының ашылу салтанаты</h3>
+          <p>2025–2026 оқу жылы салтанатты түрде басталды! Университет ауласында концерт пен ректордың құттықтауы өтті.</p>
+          <a href="#" class="read-more">Толығырақ →</a>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="hakaton.jpg" alt="Хакатон 2025">
+        <div class="news-content">
+          <h3>SmartHack 2025 – IT-жарысы</h3>
+          <p>Информатика факультетінде студенттер арасында 48 сағаттық хакатон өтті. 12 команда өз жобасын таныстырды.</p>
+          <a href="#" class="read-more">Толығырақ →</a>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="library.jpg" alt="Кітапхана">
+        <div class="news-content">
+          <h3>Электронды кітапхана жаңартылды</h3>
+          <p>Smart Campus кітапханасына 500-ден астам жаңа цифрлық оқулықтар қосылды. Барлығы тегін қолжетімді.</p>
+          <a href="#" class="read-more">Толығырақ →</a>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="oku.jpg" alt="Жаңа ғимарат">
+        <div class="news-content">
+          <h3>Жаңа оқу корпусы ашылды</h3>
+          <p>Физика-техника факультетіне арналған жаңа оқу ғимараты ашылды. Онда заманауи зертханалар орналасқан.</p>
+          <a href="#" class="read-more">Толығырақ →</a>
+        </div>
+      </div>
+
+    </div>
+
+    <a href="index.html" class="back">⬅ Басты бетке оралу</a>
+  </main>
+
+  <footer>
+    © 2025 Smart Campus
+  </footer>
+
+</body>
+</html>
+

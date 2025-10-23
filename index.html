@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Campus</title>
+  <style>
+    /* Общие стили */
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f4f6f9;
+    }
+
+    /* Шапка */
+    header {
+      background: #004a99;
+      color: white;
+      padding: 25px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    /* Основной контент */
+    main {
+      flex: 1; /* Заставляет контент занимать всё доступное пространство */
+      text-align: center;
+      padding: 20px;
+    }
+
+    .intro {
+      margin-bottom: 30px;
+    }
+
+    .intro p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    /* Кнопки */
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin: 30px auto;
+      max-width: 900px;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0056b3;
+      transform: translateY(-3px);
+    }
+
+    /* Футер */
+    footer {
+      background: #003366;
+      color: #fff;
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      button {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>🎓 Smart Campus</header>
+
+  <main>
+    <section class="intro">
+      <h2>Цифрлық кампусқа қош келдіңіз!</h2>
+      <p>
+        Бұл платформа студенттер мен оқытушыларға оқу процесін жеңілдетуге арналған.
+        Мұнда сіз сабақ кестесін, жаңалықтарды, бағаларды және университет қызметтерін көре аласыз.
+      </p>
+    </section>
+
+    <div class="buttons">
+      <a href="keste.html"><button>📋 Кесте көру</button></a>
+      <a href="zhanalyktar.html"><button>📰 Жаңалықтар</button></a>
+      <a href="kitapkhana.html"><button>📚 Электронды кітапхана</button></a>
+      <a href="kuzhat.html"><button>🗂 Құжат тапсыру</button></a>
+      <a href="online.html"><button>💬 Онлайн кеңес</button></a>
+      <a href="bagalar.html"><button>📊 Бағалар</button></a>
+      <a href="karta.html"><button>🗺 Университет картасы</button></a>
+      <a href="pikir.html"><button>💡 Пікір қалдыру</button></a>
+      <a href="mobile.html"><button>📱 Мобильді нұсқа</button></a>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Smart Campus | Барлық құқықтар қорғалған
+  </footer>
+
+</body>
+</html>
+

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Пікір қалдыру | Smart Campus</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      color: #333;
+    }
+    header {
+      background: #004a99;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 32px;
+      font-weight: bold;
+    }
+    main {
+      flex: 1;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      text-align: center;
+      color: #004a99;
+      margin-bottom: 25px;
+    }
+    form {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #004a99;
+    }
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 8px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+      box-sizing: border-box;
+    }
+    textarea {
+      resize: vertical;
+    }
+    button {
+      margin-top: 25px;
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+      width: 100%;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    .response {
+      margin-top: 20px;
+      text-align: center;
+      font-weight: bold;
+      color: green;
+      display: none;
+    }
+    a.back {
+      display: block;
+      text-align: center;
+      margin: 40px 0 20px;
+      color: #007bff;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 18px;
+    }
+    a.back:hover {
+      text-decoration: underline;
+    }
+    footer {
+      background: #003366;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>💡 Пікір қалдыру</header>
+
+  <main>
+    <h2>Пікіріңізді бізге жіберіңіз</h2>
+
+    <form id="feedbackForm">
+      <label for="name">Аты-жөніңіз:</label>
+      <input type="text" id="name" name="name" placeholder="Аты-жөніңізді енгізіңіз" required />
+
+      <label for="email">Электронды пошта:</label>
+      <input type="email" id="email" name="email" placeholder="example@edu.kz" required />
+
+      <label for="comment">Пікіріңіз:</label>
+      <textarea id="comment" name="comment" rows="5" placeholder="Пікіріңізді жазыңыз..." required></textarea>
+
+      <button type="submit">Жіберу</button>
+    </form>
+
+    <div class="response" id="responseMessage">Пікіріңіз қабылданды. Рақмет!</div>
+
+    <a href="index.html" class="back">⬅ Басты бетке оралу</a>
+  </main>
+
+  <footer>
+    © 2025 Smart Campus | Пікір қалдыру бөлімі
+  </footer>
+
+  <script>
+    const form = document.getElementById('feedbackForm');
+    const responseMessage = document.getElementById('responseMessage');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      // Қазіргі кезде серверге жіберу жоқ, тек хабарландыру көрсету
+      responseMessage.style.display = 'block';
+
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>

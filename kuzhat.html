@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Құжат тапсыру | Smart Campus</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #004a99;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    main {
+      flex: 1;
+      padding: 40px 5%;
+      text-align: center;
+    }
+
+    h2 {
+      color: #004a99;
+      margin-bottom: 20px;
+    }
+
+    form {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      max-width: 600px;
+      margin: 0 auto;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #004a99;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 8px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    input[type="file"] {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    button {
+      margin-top: 25px;
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    a.back {
+      display: block;
+      text-align: center;
+      margin: 40px 0 20px;
+      color: #007bff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a.back:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #003366;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>🗂 Құжат тапсыру</header>
+
+  <main>
+    <h2>Онлайн өтініш формасы</h2>
+    <p style="max-width:600px; margin:0 auto 30px; color:#333;">
+      Төмендегі форманы толтыру арқылы қажетті анықтамалар мен құжаттарға онлайн өтініш бере аласыз.
+      Барлық өтініштер 2–3 жұмыс күні ішінде қаралады.
+    </p>
+
+    <form>
+      <label for="fullname">Толық аты-жөніңіз:</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Аты-жөніңізді енгізіңіз" required>
+
+      <label for="email">Электронды пошта:</label>
+      <input type="email" id="email" name="email" placeholder="example@edu.kz" required>
+
+      <label for="document">Құжат түрі:</label>
+      <select id="document" name="document" required>
+        <option value="">-- Таңдаңыз --</option>
+        <option value="анықтама">Анықтама (студент екені туралы)</option>
+        <option value="транскрипт">Транскрипт</option>
+        <option value="академиялық">Академиялық анықтама</option>
+        <option value="басқа">Басқа құжат</option>
+      </select>
+
+      <label for="message">Қосымша ақпарат (міндетті емес):</label>
+      <textarea id="message" name="message" rows="4" placeholder="Қысқаша түсіндірме (қажет болса)"></textarea>
+
+      <label for="file">Қажет болса, файл тіркеңіз:</label>
+      <input type="file" id="file" name="file" accept=".pdf,.jpg,.png,.docx">
+
+      <button type="submit">📤 Өтінішті жіберу</button>
+    </form>
+
+    <a href="index.html" class="back">⬅ Басты бетке оралу</a>
+  </main>
+
+  <footer>
+    © 2025 Smart Campus | Құжат тапсыру бөлімі
+  </footer>
+
+</body>
+</html>

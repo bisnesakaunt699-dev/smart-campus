@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Мобильді нұсқа | Smart Campus</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background: #004a99;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    main {
+      flex: 1;
+      padding: 15px;
+    }
+    .button-list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      padding: 18px 0;
+      font-size: 20px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 3px 8px rgba(0,123,255,0.6);
+      transition: background-color 0.3s ease;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    a.back {
+      display: block;
+      margin: 30px auto 10px;
+      text-align: center;
+      font-weight: bold;
+      color: #007bff;
+      font-size: 18px;
+      text-decoration: none;
+    }
+    a.back:hover {
+      text-decoration: underline;
+    }
+    footer {
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 12px 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>📱 Мобильді нұсқа</header>
+
+  <main>
+    <div class="button-list">
+      <button onclick="location.href='keste.html'">📋 Кесте көру</button>
+      <button onclick="location.href='zhanalyktar.html'">📰 Жаңалықтар</button>
+      <button onclick="location.href='elektrondy_kyptkhana.html'">📚 Электронды кітапхана</button>
+      <button onclick="location.href='kyjat_tapsyru.html'">🗂 Құжат тапсыру</button>
+      <button onclick="location.href='onlain_kenes.html'">💬 Онлайн кеңес</button>
+      <button onclick="location.href='bagalar.html'">📊 Бағалар</button>
+      <button onclick="location.href='university_map.html'">🗺 Университет картасы</button>
+      <button onclick="location.href='pikyr_kaldyru.html'">💡 Пікір қалдыру</button>
+      <button onclick="location.href='mobile_version.html'">📱 Мобильді нұсқа</button>
+    </div>
+    <a href="index.html" class="back">⬅ Басты бетке оралу</a>
+  </main>
+
+  <footer>
+    © 2025 Smart Campus | Мобильді нұсқа
+  </footer>
+
+</body>
+</html>

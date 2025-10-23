@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Университет картасы | Smart Campus</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"
+  />
+  <style>
+    body, html {
+      height: 100%;
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f4f6f9;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: #004a99;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 32px;
+      font-weight: bold;
+    }
+    #map {
+      flex: 1;
+      min-height: 400px;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    footer {
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 12px;
+      font-size: 14px;
+    }
+    a.back {
+      margin: 15px auto;
+      display: inline-block;
+      text-decoration: none;
+      color: #007bff;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    a.back:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>🗺 Университет картасы</header>
+
+  <main>
+    <div id="map"></div>
+    <a href="index.html" class="back">⬅ Басты бетке оралу</a>
+  </main>
+
+  <footer>
+    © 2025 Smart Campus | Университет картасы бөлімі
+  </footer>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script>
+    // Университеттің координаттары (мысалы, Назарбаев Университеті)
+    const universityCoords = [51.1318, 71.4206];
+
+    const map = L.map('map').setView(universityCoords, 16);
+
+    // OpenStreetMap қабаты
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution:
+        '&copy; <a href="https://openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+      maxZoom: 19,
+    }).addTo(map);
+
+    // Маркер және балун
+    L.marker(universityCoords)
+      .addTo(map)
+      .bindPopup('<b>Smart Campus Университеті</b><br>Мекенжайы: Қала, көше, 123')
+      .openPopup();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Электронды кітапхана | Smart Campus</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #004a99;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    main {
+      flex: 1;
+      padding: 40px 5%;
+    }
+
+    h2 {
+      color: #004a99;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .library-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .book-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 300px;
+      overflow: hidden;
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    .book-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .book-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .book-content {
+      padding: 15px;
+    }
+
+    .book-content h3 {
+      color: #004a99;
+      margin: 10px 0;
+    }
+
+    .book-content p {
+      color: #333;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .download-btn {
+      display: inline-block;
+      margin-top: 10px;
+      background: #007bff;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    .download-btn:hover {
+      background: #0056b3;
+    }
+
+    a.back {
+      display: block;
+      text-align: center;
+      margin: 40px 0 20px;
+      color: #007bff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a.back:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #003366;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>📚 Электронды кітапхана</header>
+
+  <main>
+    <h2>Smart Campus цифрлық кітапханасына қош келдіңіз!</h2>
+    <p style="text-align:center; max-width:700px; margin: 0 auto 40px;">
+      Мұнда сіз оқу, ғылыми және анықтамалық әдебиеттердің электронды нұсқаларын таба аласыз.
+      Барлық кітаптар тегін және университет пайдаланушыларына қолжетімді.
+    </p>
+
+    <div class="library-container">
+
+      <div class="book-card">
+        <img src="11.jpg" alt="Алгоритмдер және деректер құрылымы">
+        <div class="book-content">
+          <h3>Алгоритмдер және деректер құрылымы</h3>
+          <p>Бағдарламалаудың негізгі алгоритмдері мен деректер құрылымдары туралы курс.</p>
+          <a href="#" class="download-btn">📥 Жүктеу (PDF)</a>
+        </div>
+      </div>
+
+      <div class="book-card">
+        <img src="22.jpg" alt="Python негіздері">
+        <div class="book-content">
+          <h3>Python негіздері</h3>
+          <p>Жаңадан бастаушыларға арналған Python тілі бойынша интерактивті оқу құралы.</p>
+          <a href="#" class="download-btn">📥 Жүктеу (PDF)</a>
+        </div>
+      </div>
+
+      <div class="book-card">
+        <img src="33.jpg" alt="Математикалық талдау">
+        <div class="book-content">
+          <h3>Математикалық талдау</h3>
+          <p>Инженерлік және ІТ-мамандықтарға арналған тереңдетілген курс.</p>
+          <a href="#" class="download-btn">📥 Жүктеу (PDF)</a>
+        </div>
+      </div>
+
+      <div class="book-card">
+        <img src="44.jpg" alt="Жасанды интеллектке кіріспе">
+        <div class="book-content">
+          <h3>Жасанды интеллектке кіріспе</h3>
+          <p>AI және машиналық оқыту негіздері. Практикалық мысалдармен.</p>
+          <a href="#" class="download-btn">📥 Жүктеу (PDF)</a>
+        </div>
+      </div>
+
+      <div class="book-card">
+        <img src="55.jpg" alt="Деректер қорының негіздері">
+        <div class="book-content">
+          <h3>Деректер қорының негіздері</h3>
+          <p>SQL тілінің синтаксисі, сұраныстар және деректерді модельдеу принциптері.</p>
+          <a href="#" class="download-btn">📥 Жүктеу (PDF)</a>
+        </div>
+      </div>
+
+    </div>
+
+    <a href="index.html" class="back">⬅ Басты бетке оралу</a>
+  </main>
+
+  <footer>
+    © 2025 Smart Campus | Электронды кітапхана бөлімі
+  </footer>
+
+</body>
+</html>
